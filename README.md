@@ -3,7 +3,7 @@
   <h1>DynamicTextAnchors (DTA)</h1>
 
   ![NPM Version](https://img.shields.io/npm/v/dynamic-text-anchors)
-  ![Bundle Size](https://img.shields.io/bundlephobia/minzip/dynamic-text-anchors)
+  ![Bundle Size](https://deno.bundlejs.com/badge?q=dynamic-text-anchors)
 </div>
 
 **Table of contents**
