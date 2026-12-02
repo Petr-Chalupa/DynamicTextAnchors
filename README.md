@@ -1,15 +1,19 @@
-# DynamicTextAnchors (DTA) <!-- omit in toc -->
+<div align="center">
+  <img src="demo/assets/icon.svg" alt="DTA Logo" width="72" height="72" />
+  <h1>DynamicTextAnchors (DTA)</h1>
 
-![NPM Version](https://img.shields.io/npm/v/dynamic-text-anchors)
+  ![NPM Version](https://img.shields.io/npm/v/dynamic-text-anchors)
+  ![Bundle Size](https://img.shields.io/bundlephobia/minzip/dynamic-text-anchors)
+</div>
 
 **Table of contents**
 
-- [Annotation](#annotation)
+- [Overview](#overview)
 - [Installation](#installation)
 
 ---
 
-## Annotation
+## Overview
 
 > DynamicTextAnchors (DTA) is a TypeScript library for creating resilient text anchors that can be reliably relocated even after a document has been modified. The library is designed around a generic tree abstraction, making it independent of any particular document model (DOM, XML, Markdown, etc.).
 
